@@ -1,4 +1,4 @@
-Church turing thesis
+Church turing thesis [V]
 
 What is an algorithm
 
