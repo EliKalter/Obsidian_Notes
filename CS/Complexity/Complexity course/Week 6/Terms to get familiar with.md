@@ -18,4 +18,3 @@ The  embedding of anything into text in a way that a TM can process
 What is R? What is RE? What is coRE?
 
 Minlex order?
-
