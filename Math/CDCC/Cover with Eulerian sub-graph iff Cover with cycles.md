@@ -20,3 +20,14 @@
 >Lemma:
 >	Any such circuit can be broken down into cycles such that the edges covered are the same edges.
 >	Will show in induction on $n$. Because if $n = 2$ we are done. And for general $n$, if for all other nodes $v_j$ for $j = 2,...,n-1$ $v_j$ appears only once, than we are done. Other wise, there is some other $j$. Take the first and second times j appears. Between them there is one clean cycle. The circuit with that cycle removed is also such a circuit, by the i.h. it can be broken down into cycles. And the union of that split, with that cycle from j is what we need.
+
+
+$$\mathscr{Q}$$
+$$\mathrm{XXXMMIV}$$
+$$\mathbf{M}$$
+$$\mathit{L}$$
+
+$$\mathsf{L}$$
+$$\mathtt{tttt}$$
+$$\mathnormal{abcdefgHHHGGO}$$
+ 

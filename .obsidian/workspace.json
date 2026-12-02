@@ -11,10 +11,14 @@
             "id": "72242102db9590dd",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "CS/Complexity/Complexity course/Week 6/Terms to get familiar with.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Terms to get familiar with"
             }
           }
         ]
@@ -180,9 +184,11 @@
   },
   "active": "72242102db9590dd",
   "lastOpenFiles": [
+    "CS/Complexity/Complexity course/Index.md",
+    "CS/Complexity/Complexity course/Week 6/Terms to get familiar with.md",
+    "CS/Complexity/Complexity course/Week 6",
     "CS/Complexity/Complexity course/Questions.md",
     "CS/Complexity/Complexity course/There are non regular languages.md",
-    "CS/Complexity/Complexity course/Index.md",
     "CS/Complexity/Complexity course",
     "Math/Logic/Intro to logic course",
     "Math/Logic",
