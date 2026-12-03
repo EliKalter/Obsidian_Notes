@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CS/Complexity/Complexity course/Week 6/Terms to get familiar with.md",
+                "file": "CS/Complexity/Complexity course/CFL/Conversions/CFG to NPDA.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Terms to get familiar with"
+              "title": "CFG to NPDA"
             }
           }
         ]
@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 202.500732421875
+    "width": 264.500732421875
   },
   "right": {
     "id": "390efd56954fe1b1",
@@ -184,8 +184,23 @@
   },
   "active": "72242102db9590dd",
   "lastOpenFiles": [
-    "CS/Complexity/Complexity course/Index.md",
+    "CS/Complexity/Complexity course/CFL/Conversions/NPDA to CFG.md",
+    "CS/Complexity/Complexity course/CFL/Conversions/CFL to CFG.md",
+    "CS/Complexity/Complexity course/CFL/Conversions/CFG to CFL.md",
+    "CS/Complexity/Complexity course/CFL/Conversions/NPDA to CFL.md",
+    "CS/Complexity/Complexity course/CFL/Conversions/Conversions list.md",
+    "CS/Complexity/Complexity course/CFL/Conversions/CFL to NPDA.md",
+    "CS/Complexity/Complexity course/CFL/Conversions/CFG to NPDA.md",
+    "CS/Complexity/Complexity course/CFL/Conversions",
+    "CS/Complexity/Complexity course/CFL/DFA/NDFA.md",
+    "CS/Complexity/Complexity course/CFL/DFA/DDFA.md",
+    "CS/Complexity/Complexity course/CFL/CFL.md",
+    "CS/Complexity/Complexity course/CFL/DFA",
+    "CS/Complexity/Complexity course/CFL/DFA.md",
+    "CS/Complexity/Complexity course/CFL/CFG.md",
     "CS/Complexity/Complexity course/Week 6/Terms to get familiar with.md",
+    "CS/Complexity/Complexity course/CFL",
+    "CS/Complexity/Complexity course/Index.md",
     "CS/Complexity/Complexity course/Week 6",
     "CS/Complexity/Complexity course/Questions.md",
     "CS/Complexity/Complexity course/There are non regular languages.md",
@@ -195,7 +210,6 @@
     "CS/Complexity",
     "CS",
     "Untitled.base",
-    "Math/Untitled.base",
     "Math/Alg Struct/Group Theory/חבורות P ומשפטי סילו/משפטי סילו.md",
     "Math/Alg Struct/Group Theory/חבורות P ומשפטי סילו/חבורות P ומשפטי סילו.md",
     "Welcome.md",
