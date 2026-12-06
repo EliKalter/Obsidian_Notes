@@ -1,5 +1,7 @@
 
 
+This entire subject should be expanded on later (Maybe chapter 9)
+
 >Def (Linear bounded automation):
 >	A linear bounded automation is similar to a TM, but it is only allowed to use the tape area where the input was. If it tries to move to the left (or right) of the input, the movement is ignored
 
