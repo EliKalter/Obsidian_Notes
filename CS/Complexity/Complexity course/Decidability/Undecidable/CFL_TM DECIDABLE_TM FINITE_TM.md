@@ -13,3 +13,5 @@
 >	
 >	In all this cases we have built $M'$ such that the assumed (In contrary) decider will decide one way if $T$ accepts $w$ and the other way o.w., thus we can build a decider for $A_{TM}$ in contradiction.
 
+>Note:
+>	All this results (And some of the ones we have shown before in detail) are implied immediately by the [[Riche's theorem]] (We will see later in a problem)
