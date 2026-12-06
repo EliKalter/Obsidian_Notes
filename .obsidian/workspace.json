@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CS/Complexity/Complexity course/Decidability/Undecidable/PCP.md",
+                "file": "CS/Complexity/Complexity course/Decidability/Undecidable/Methods of showing undecidablity/Reduction.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "PCP"
+              "title": "Reduction"
             }
           }
         ]
@@ -184,8 +184,12 @@
   },
   "active": "215a596663ff529d",
   "lastOpenFiles": [
-    "CS/Complexity/Complexity course/Decidability/Undecidable/ALL_CFG.md",
+    "CS/Complexity/Complexity course/Mapping reducibility/Using mapping reducability to show decidability.md",
+    "CS/Complexity/Complexity course/Mapping reducibility/Mapping reducability.md",
+    "CS/Complexity/Complexity course/Mapping reducibility/Computable function.md",
     "CS/Complexity/Complexity course/Decidability/Undecidable/PCP.md",
+    "CS/Complexity/Complexity course/Mapping reducibility",
+    "CS/Complexity/Complexity course/Decidability/Undecidable/ALL_CFG.md",
     "CS/Complexity/Complexity course/Decidability/Undecidable/E_LBA.md",
     "CS/Complexity/Complexity course/Decidability/Undecidable/EQ_CFG.md",
     "CS/Complexity/Complexity course/Comp models/LBA.md",
@@ -208,9 +212,6 @@
     "CS/Complexity/Complexity course/Unrecognizability.md",
     "CS/Complexity/Complexity course/Decidability/Undecidable/A_TM.md",
     "CS/Complexity/Complexity course/Week 6/Terms to get familiar with.md",
-    "CS/Complexity/Complexity course/Decidability/Undecidable/A_DEC.md",
-    "CS/Complexity/Complexity course/Decidability/Decidable/Context free/The interesting case of EQ_CFG.md",
-    "CS/Complexity/Complexity course/Decidability/Decidable/Context free/E_CFG.md",
     "CS/Complexity/Complexity course/Decidability/Decidable/Context free",
     "CS/Complexity/Complexity course/Decidability/Decidable/Reg",
     "CS/Complexity/Complexity course/Decidability",
@@ -218,7 +219,6 @@
     "CS/Complexity/Complexity course/Reg langauge",
     "CS/Complexity/Complexity course/Decidability/Undecidable",
     "CS/Complexity/Complexity course/Decidability/Decidable",
-    "CS/Complexity/Complexity course/CFL/Conversions",
-    "CS/Complexity/Complexity course/Comp models/PDA"
+    "CS/Complexity/Complexity course/CFL/Conversions"
   ]
 }

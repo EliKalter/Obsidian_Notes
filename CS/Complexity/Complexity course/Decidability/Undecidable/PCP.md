@@ -28,4 +28,4 @@ This is supposed to be an example of a problem that is not decidable, that does 
 >Proof:
 >	>The  proof is by [[Reduction]] of [[A_TM]] to $PCP$.
 >	
->	>
+>	>TODO
