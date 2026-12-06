@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CS/Complexity/Complexity course/Decidability/Undecidable/Methods of showing undecidablity/Computation history.md",
+                "file": "CS/Complexity/Complexity course/Comp models/LBA.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Computation history"
+              "title": "LBA"
             }
           }
         ]
@@ -184,13 +184,16 @@
   },
   "active": "68d30363d0602fa2",
   "lastOpenFiles": [
-    "CS/Complexity/Complexity course/Decidability/Undecidable/Methods of showing undecidablity/Reduction.md",
+    "CS/Complexity/Complexity course/Decidability/Decidable/Context free/A_CFG.md",
+    "CS/Complexity/Complexity course/Comp models/LBA.md",
+    "CS/Complexity/Complexity course/Decidability/Decidable/Reg/A_DFA.md",
     "CS/Complexity/Complexity course/Decidability/Undecidable/Methods of showing undecidablity/Computation history.md",
+    "CS/Complexity/Complexity course/Decidability/Undecidable/CFL_TM DECIDABLE_TM FINITE_TM.md",
+    "CS/Complexity/Complexity course/Decidability/Undecidable/Methods of showing undecidablity/Reduction.md",
     "CS/Complexity/Complexity course/Decidability/Undecidable/Methods of showing undecidablity",
     "CS/Complexity/Complexity course/Decidability/Decidable iff recognizable and co-recognizable.md",
     "CS/Complexity/Complexity course/Decidability/Decidability.md",
     "CS/Complexity/Complexity course/Decidability/Undecidable/EQ_TM.md",
-    "CS/Complexity/Complexity course/Decidability/Undecidable/CFL_TM DECIDABLE_TM FINITE_TM.md",
     "CS/Complexity/Complexity course/Decidability/Undecidable/REG_TM.md",
     "CS/Complexity/Complexity course/Decidability/Undecidable/E_TM.md",
     "CS/Complexity/Complexity course/Decidability/Undecidable/HALT_TM.md",
@@ -211,9 +214,6 @@
     "CS/Complexity/Complexity course/Decidability",
     "CS/Complexity/Complexity course/Comp models/DFA.md",
     "CS/Complexity/Complexity course/Comp models/PDA/DPDA.md",
-    "CS/Complexity/Complexity course/Comp models/PDA/NPDA.md",
-    "CS/Complexity/Complexity course/Comp models/NPDA.md",
-    "CS/Complexity/Complexity course/Decidability/Decidable/Reg/A_DFA.md",
     "CS/Complexity/Complexity course/Comp models",
     "CS/Complexity/Complexity course/Reg langauge",
     "CS/Complexity/Complexity course/Decidability/Undecidable",
