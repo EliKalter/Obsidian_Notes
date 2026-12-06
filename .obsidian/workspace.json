@@ -4,21 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "0a177773ed7b7364",
+        "id": "7f69a94112e5b359",
         "type": "tabs",
         "children": [
           {
-            "id": "72242102db9590dd",
+            "id": "68f93592c4c864e5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CS/Complexity/Complexity course/CFL/Conversions/CFG to NPDA.md",
+                "file": "CS/Complexity/Complexity course/Decidability/Undecidable/REG_TM.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "CFG to NPDA"
+              "title": "REG_TM"
             }
           }
         ]
@@ -182,37 +182,43 @@
       "bases:Create new base": false
     }
   },
-  "active": "72242102db9590dd",
+  "active": "68f93592c4c864e5",
   "lastOpenFiles": [
+    "CS/Complexity/Complexity course/Decidability/Undecidable/E_TM.md",
+    "CS/Complexity/Complexity course/Decidability/Undecidable/REG_TM.md",
+    "CS/Complexity/Complexity course/Decidability/Undecidable/HALT_TM.md",
+    "CS/Complexity/Complexity course/Unrecognizability.md",
+    "CS/Complexity/Complexity course/Decidability/Undecidable/A_TM.md",
+    "CS/Complexity/Complexity course/Decidability/Decidable iff recognizable and co-recognizable.md",
+    "CS/Complexity/Complexity course/Decidability/Decidability.md",
+    "CS/Complexity/Complexity course/Comp models/TM.md",
+    "CS/Complexity/Complexity course/Week 6/Terms to get familiar with.md",
+    "CS/Complexity/Complexity course/Decidability/Undecidable/A_DEC.md",
+    "CS/Complexity/Complexity course/Decidability/Decidable/Context free/The interesting case of EQ_CFG.md",
+    "CS/Complexity/Complexity course/Decidability/Decidable/Context free/E_CFG.md",
+    "CS/Complexity/Complexity course/Decidability/Decidable/Context free/A given fixed CFL.md",
+    "CS/Complexity/Complexity course/Decidability/Decidable/Reg/EQ_DFA.md",
+    "CS/Complexity/Complexity course/Decidability/Decidable/Context free",
+    "CS/Complexity/Complexity course/Decidability/Decidable/Reg/E_DFA.md",
+    "CS/Complexity/Complexity course/Decidability/Decidable/Reg/A_REX.md",
+    "CS/Complexity/Complexity course/Decidability/Decidable/Reg/A_NFA.md",
+    "CS/Complexity/Complexity course/Decidability/Decidable/Reg",
+    "CS/Complexity/Complexity course/Decidability",
+    "CS/Complexity/Complexity course/Comp models/DFA.md",
+    "CS/Complexity/Complexity course/Comp models/PDA/DPDA.md",
+    "CS/Complexity/Complexity course/Comp models/PDA/NPDA.md",
+    "CS/Complexity/Complexity course/Comp models/NPDA.md",
+    "CS/Complexity/Complexity course/Decidability/Decidable/Reg/A_DFA.md",
+    "CS/Complexity/Complexity course/Comp models",
+    "CS/Complexity/Complexity course/Decidability/Decidable/Context free/A_CFG.md",
+    "CS/Complexity/Complexity course/Reg langauge",
+    "CS/Complexity/Complexity course/Decidability/Undecidable",
+    "CS/Complexity/Complexity course/CFL/Conversions/CFG to NPDA.md",
+    "CS/Complexity/Complexity course/Decidability/Decidable",
     "CS/Complexity/Complexity course/CFL/Conversions/NPDA to CFG.md",
     "CS/Complexity/Complexity course/CFL/Conversions/CFL to CFG.md",
-    "CS/Complexity/Complexity course/CFL/Conversions/CFG to CFL.md",
-    "CS/Complexity/Complexity course/CFL/Conversions/NPDA to CFL.md",
-    "CS/Complexity/Complexity course/CFL/Conversions/Conversions list.md",
-    "CS/Complexity/Complexity course/CFL/Conversions/CFL to NPDA.md",
-    "CS/Complexity/Complexity course/CFL/Conversions/CFG to NPDA.md",
     "CS/Complexity/Complexity course/CFL/Conversions",
-    "CS/Complexity/Complexity course/CFL/DFA/NDFA.md",
-    "CS/Complexity/Complexity course/CFL/DFA/DDFA.md",
-    "CS/Complexity/Complexity course/CFL/CFL.md",
-    "CS/Complexity/Complexity course/CFL/DFA",
-    "CS/Complexity/Complexity course/CFL/DFA.md",
-    "CS/Complexity/Complexity course/CFL/CFG.md",
-    "CS/Complexity/Complexity course/Week 6/Terms to get familiar with.md",
-    "CS/Complexity/Complexity course/CFL",
-    "CS/Complexity/Complexity course/Index.md",
-    "CS/Complexity/Complexity course/Week 6",
-    "CS/Complexity/Complexity course/Questions.md",
-    "CS/Complexity/Complexity course/There are non regular languages.md",
-    "CS/Complexity/Complexity course",
-    "Math/Logic/Intro to logic course",
-    "Math/Logic",
-    "CS/Complexity",
-    "CS",
-    "Untitled.base",
-    "Math/Alg Struct/Group Theory/חבורות P ומשפטי סילו/משפטי סילו.md",
-    "Math/Alg Struct/Group Theory/חבורות P ומשפטי סילו/חבורות P ומשפטי סילו.md",
-    "Welcome.md",
-    "README.md"
+    "CS/Complexity/Complexity course/Comp models/PDA",
+    "CS/Complexity/Complexity course/CFL"
   ]
 }
