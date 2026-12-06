@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CS/Complexity/Complexity course/Decidability/Undecidable/REG_TM.md",
+                "file": "CS/Complexity/Complexity course/Decidability/Undecidable/CFL_TM DECIDABLE_TM FINITE_TM.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "REG_TM"
+              "title": "CFL_TM DECIDABLE_TM FINITE_TM"
             }
           }
         ]
@@ -184,8 +184,9 @@
   },
   "active": "68f93592c4c864e5",
   "lastOpenFiles": [
-    "CS/Complexity/Complexity course/Decidability/Undecidable/E_TM.md",
     "CS/Complexity/Complexity course/Decidability/Undecidable/REG_TM.md",
+    "CS/Complexity/Complexity course/Decidability/Undecidable/CFL_TM DECIDABLE_TM FINITE_TM.md",
+    "CS/Complexity/Complexity course/Decidability/Undecidable/E_TM.md",
     "CS/Complexity/Complexity course/Decidability/Undecidable/HALT_TM.md",
     "CS/Complexity/Complexity course/Unrecognizability.md",
     "CS/Complexity/Complexity course/Decidability/Undecidable/A_TM.md",
@@ -216,7 +217,6 @@
     "CS/Complexity/Complexity course/CFL/Conversions/CFG to NPDA.md",
     "CS/Complexity/Complexity course/Decidability/Decidable",
     "CS/Complexity/Complexity course/CFL/Conversions/NPDA to CFG.md",
-    "CS/Complexity/Complexity course/CFL/Conversions/CFL to CFG.md",
     "CS/Complexity/Complexity course/CFL/Conversions",
     "CS/Complexity/Complexity course/Comp models/PDA",
     "CS/Complexity/Complexity course/CFL"
