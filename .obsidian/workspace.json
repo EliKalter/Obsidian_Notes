@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "bc7658e4ec9aa295",
+        "id": "6914ed8463be6b88",
         "type": "tabs",
         "children": [
           {
-            "id": "215a596663ff529d",
+            "id": "3bf1cf0311f93d33",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 264.500732421875
+    "width": 200
   },
   "right": {
     "id": "390efd56954fe1b1",
@@ -94,6 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "CS/Complexity/Complexity course/Unrecognizibility/EQ_TM/C(EQ_TM).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -103,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for C(EQ_TM)"
             }
           },
           {
@@ -179,25 +180,37 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false
+      "bases:Create new base": false,
+      "export-studio:Export notes…": false
     }
   },
-  "active": "215a596663ff529d",
+  "active": "d86279585837398f",
   "lastOpenFiles": [
-    "CS/Complexity/Complexity course/Unrecognizibility/EQ_TM/EQ_TM.md",
     "CS/Complexity/Complexity course/Unrecognizibility/EQ_TM/C(EQ_TM).md",
+    "C(EQ_TM)/C(EQ_TM)_output.tex",
+    "C(EQ_TM)/header.tex",
+    "C(EQ_TM)",
+    "CS/Complexity/Complexity course/Unrecognizibility/C(A_TM) the completion of A_TM.md",
+    "Exports/Export.pdf",
+    "Exports",
+    "CS/Complexity/Complexity course/Unrecognizibility/Unrecognizability.md",
+    "CS/Complexity/Complexity course/Weeks/Week 6/Exercise.md",
+    "CS/Complexity/Complexity course/Weeks/Week 6/Terms to get familiar with.md",
+    "CS/Complexity/Complexity course/Weeks/Week 6/Recitation.md",
+    "CS/Complexity/Complexity course/Universal TM",
+    "CS/Complexity/Complexity course/Comp models/Untitled",
+    "CS/Complexity/Complexity course/Weeks",
+    "CS/Complexity/Complexity course/Untitled.md",
+    "CS/Complexity/Complexity course/Unrecognizibility/EQ_TM/EQ_TM.md",
     "CS/Complexity/Complexity course/Decidability/Undecidable/EQ_CFG.md",
     "CS/Complexity/Complexity course/Decidability/Undecidable/ALL_CFG.md",
     "CS/Complexity/Complexity course/Unrecognizibility/EQ_TM",
-    "CS/Complexity/Complexity course/Unrecognizibility/C(A_TM) the completion of A_TM.md",
-    "CS/Complexity/Complexity course/Unrecognizibility/Unrecognizability.md",
     "CS/Complexity/Complexity course/Unrecognizibility",
     "CS/Complexity/Complexity course/Mapping reducibility/Using mapping reducability to show decidability and recognizability.md",
     "CS/Complexity/Complexity course/Decidability/Undecidable/Methods of showing undecidablity/Reduction.md",
     "CS/Complexity/Complexity course/Mapping reducibility/Mapping reducability.md",
     "CS/Complexity/Complexity course/Mapping reducibility/Computable function.md",
     "CS/Complexity/Complexity course/Decidability/Undecidable/PCP.md",
-    "CS/Complexity/Complexity course/Mapping reducibility",
     "CS/Complexity/Complexity course/Decidability/Undecidable/E_LBA.md",
     "CS/Complexity/Complexity course/Comp models/LBA.md",
     "CS/Complexity/Complexity course/Comp models/TM.md",
@@ -207,17 +220,6 @@
     "CS/Complexity/Complexity course/LBA finite configurations.md",
     "CS/Complexity/Complexity course/There are non regular languages.md",
     "CS/Complexity/Complexity course/Decidability/Decidable/Context free/A_CFG.md",
-    "CS/Complexity/Complexity course/Decidability/Decidable/Reg/A_DFA.md",
-    "CS/Complexity/Complexity course/Decidability/Undecidable/CFL_TM DECIDABLE_TM FINITE_TM.md",
-    "CS/Complexity/Complexity course/Decidability/Undecidable/Methods of showing undecidablity",
-    "CS/Complexity/Complexity course/Decidability/Decidable iff recognizable and co-recognizable.md",
-    "CS/Complexity/Complexity course/Decidability/Undecidable/EQ_TM.md",
-    "CS/Complexity/Complexity course/Decidability/Undecidable/REG_TM.md",
-    "CS/Complexity/Complexity course/Decidability/Decidable/Context free",
-    "CS/Complexity/Complexity course/Decidability/Decidable/Reg",
-    "CS/Complexity/Complexity course/Decidability",
-    "CS/Complexity/Complexity course/Comp models",
-    "CS/Complexity/Complexity course/Reg langauge",
-    "CS/Complexity/Complexity course/Decidability/Undecidable"
+    "CS/Complexity/Complexity course/Decidability/Decidable/Reg/A_DFA.md"
   ]
 }
