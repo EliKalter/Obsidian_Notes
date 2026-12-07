@@ -70,3 +70,25 @@
 >	>	Show that there are $A,B \in RE$ with $A \cap B = \emptyset$. S.t. for all $C \in R$ $C$ does not separate between $A$ and $B$.
 >	>	Proof:
 >	>		Def $A:=\{<M,w> \mid \text{M accepts w}\}, B:=\{<M,w> \mid \text{M rejects w}\}$. Both $A, B$ are recognizable (See the proof of $A_{TM}$ is recognizbale), And obviously $A \cap B = \emptyset$. But if we had $C$ decidable s.t. $A \subseteq C \wedge B \subseteq C^c$. Then we'd also have $M_C$ that decides $C$. Construct a machine $D$ that given $<M>$ does the opposite of $M_C$ does on it (Since $M_C$ is a decider, $D$ is also, thus $<D> \in A \cup B$). If $D$ accepts $<D>$ then by def $<D> \in A$, and since we know $A \subseteq C$ we conclude $<D> \in C$ thus $M_C$ accepts $<D>$ and therefor since $D$ does the opposite of $M_C$, $D$ must reject $<D>$ contradiction. And if $D$ rejects $<D>$ then $D \in B$ thus $D \not\in C$ and therefor $C$ rejects $<D>$ so $D$ must accept itself, contradiction.
+
+>Q4:
+>	We need to show that if $L$ has a minlex enumerator $E$, then $L \in R$.
+>	Given a word $w$, there are finitely many words in $\Sigma^*$ that are before $w$ in the minlex order (The minlex order is an order on $\Sigma ^ *$.). Meaning, in finite time $E$ will either halt without printing $w$, print $w$, or print stuff that are after $w$ in the minlex order.
+>	Run $E$. If it prints $w$ accept. If it halts without printing $w$ reject. If it prints something that is after $w$ in the minlex order, reject.
+>	If the language of $E$ was finite, after finite time either it prints $w$ (if $w \in L(E)$) or it halts without printing $w$. If the lang of $E$ is infinite, in finite time it finishes caring for the words that are before $w$ in the ordering, then it either prints $w$ in which case we accept, or it must go to print something after $w$ in which case we reject.
+
+>Q5:
+>	We need to show that $L:= COMMON_{TM}$ is recognizable.
+>	>a)
+>	>	They propose the machine that goes over all the words in minlex order, for each word, it runs the first machine, and only if the first machine accepts, it runs the second machine, and only if also that accepts, it accepts, but if both reject, it moves on to the next word. And they ask to explain why that machine does not recognize $L$.
+>	>	Answer: Because if we define $M$ to loop on the input $\varepsilon$ and accept immediately anything else, then obviously $<M,M> \in L$ but that machine will never realise it because it will never move on from trying to wait for $M$ to accept the input $\varepsilon$.
+>	
+>	>b)
+>	>	Let $T$ be a machine, that takes $<M_1,M_2,w>$ two machines and a word, and simulates the machines on that word one step at a time. If it ever reaches a step in which both machines have accepted, it accepts.
+>	>	Suppose we are given $<M_1,M_2>$. Start with empty "simulation tape" and for every $k$ from $1$ to $\infty$ do:
+>	>		Run one step in all the machines simulated on the "simulation tape", if any accepted, accept.
+>	>		Add to the simulation tape a simulation of the machine $<T,<M_1,M_2,w_k>>$ where $w_k$ is the $k$'th word from the minlex ordering of $\Sigma ^*$.
+>	>		(Increase $k$)
+>	
+>	>c)
+>	>	If some word $w$ is accepted by both machines, after $k$ steps ($w = w_k$), the simulation of $T$ on the two machines running on $w$ will be added to the "simulation tape". And if $K$ is large enough so that both machines accept $w$ after that many steps (And there is such $K$ because we assumed...), then after that many runs of that simulation (Which will happen after $K$ runs of the outer loop as every existing simulation runs one step every round of the outer loop), both simulated machines under the simulation of $T$ will accept, so $T$ will accept so our machine will as well.
