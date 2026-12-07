@@ -57,4 +57,16 @@
 >	>	Take any language that is recognizable but not decidable ($A_{TM}$ will suffice). Call it $L_1$. Then $L_1 \in RE \setminus R$. Then take $L_2:=L_1^c$. Obviously $L_2 \in coRE \setminus R$. And now notice that $L_1 \cup L_2 = \Sigma^*$ which is decidable with the machine that always accepts.
 >	
 >	>b)
->	>	
+>	>	If $L_1 \subseteq L_2$ and $L_1 \not\in RE$ is it possible that $L_2 \in RE$?
+>	>	Answer: YES.
+>	>	Take $L_1 := A_{TM}^c$ and $L_2:= \Sigma^*$. Obviously $L_1 \not\in RE$. $L_2 \in R \subset RE$, and $L_1 \subset L_2$.
+>	
+>	>c)
+>	>	Let $A,B \in coRE$ with $A \cap B = \emptyset$. Prove that there is some $C \in R$ s.t. $A \subseteq C$ and $B \subseteq C^c$.
+>	>	Proof:
+>	>		Let $M_1$ be a machine that recognizes $A^c$ and $M_2$ a machine that recognizes $B^c$. Construct a new machine $M$, that given a word $w$ (Since $A \cap B = \emptyset$, $w \in A^c \cup B^c$), it will simulate $M_1$ and $M_2$ on it one step at a time, and at any point, if $M_1$ accepts it ($w \not\in A$) reject, and if $M_2$ accepts it $w \not\in B$, accept. We are promised it will halt, thus it is a decider, denote $C:=L(M) \in R$. Let us show $A \subseteq C$ and $B \subseteq C^c$. Suppose $w \in A$, then we are given $w \not\in B$ (And obviously $w \not\in A^c$) thus $M$ will halt on $w$ when $M_2$ accepts is as being in $B^c$, and we accept. Similarly, suppose $w \in B$. then $w \not\in A$ and $w \not\in B^c$ thus $M$ stops on it when $M_1$ accepts if for being in $A^c$, and we reject, so $w \in C^c$ as required.
+>	
+>	>d)
+>	>	Show that there are $A,B \in RE$ with $A \cap B = \emptyset$. S.t. for all $C \in R$ $C$ does not separate between $A$ and $B$.
+>	>	Proof:
+>	>		Def $A:=\{<M,w> \mid \text{M accepts w}\}, B:=\{<M,w> \mid \text{M rejects w}\}$. Both $A, B$ are recognizable (See the proof of $A_{TM}$ is recognizbale), And obviously $A \cap B = \emptyset$. But if we had $C$ decidable s.t. $A \subseteq C \wedge B \subseteq C^c$. Then we'd also have $M_C$ that decides $C$. Construct a machine $D$ that given $<M>$ does the opposite of $M_C$ does on it (Since $M_C$ is a decider, $D$ is also, thus $<D> \in A \cup B$). If $D$ accepts $<D>$ then by def $<D> \in A$, and since we know $A \subseteq C$ we conclude $<D> \in C$ thus $M_C$ accepts $<D>$ and therefor since $D$ does the opposite of $M_C$, $D$ must reject $<D>$ contradiction. And if $D$ rejects $<D>$ then $D \in B$ thus $D \not\in C$ and therefor $C$ rejects $<D>$ so $D$ must accept itself, contradiction.
