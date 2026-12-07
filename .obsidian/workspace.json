@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CS/Complexity/Complexity course/Unrecognizibility/EQ_TM/C(EQ_TM).md",
+                "file": "CS/Complexity/Complexity course/Weeks/Week 6/Exercise.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "C(EQ_TM)"
+              "title": "Exercise"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "CS/Complexity/Complexity course/Unrecognizibility/EQ_TM/C(EQ_TM).md",
+                "file": "CS/Complexity/Complexity course/Weeks/Week 6/Exercise.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for C(EQ_TM)"
+              "title": "Backlinks for Exercise"
             }
           },
           {
@@ -184,8 +184,11 @@
       "export-studio:Export notes…": false
     }
   },
-  "active": "d86279585837398f",
+  "active": "3bf1cf0311f93d33",
   "lastOpenFiles": [
+    "CS/Complexity/Complexity course/Decidability/Decidable iff recognizable and co-recognizable.md",
+    "CS/Complexity/Complexity course/Decidability/Decidability.md",
+    "CS/Complexity/Complexity course/Weeks/Week 6/Exercise.md",
     "CS/Complexity/Complexity course/Unrecognizibility/EQ_TM/C(EQ_TM).md",
     "C(EQ_TM)/C(EQ_TM)_output.tex",
     "C(EQ_TM)/header.tex",
@@ -194,7 +197,6 @@
     "Exports/Export.pdf",
     "Exports",
     "CS/Complexity/Complexity course/Unrecognizibility/Unrecognizability.md",
-    "CS/Complexity/Complexity course/Weeks/Week 6/Exercise.md",
     "CS/Complexity/Complexity course/Weeks/Week 6/Terms to get familiar with.md",
     "CS/Complexity/Complexity course/Weeks/Week 6/Recitation.md",
     "CS/Complexity/Complexity course/Universal TM",
@@ -214,7 +216,6 @@
     "CS/Complexity/Complexity course/Decidability/Undecidable/E_LBA.md",
     "CS/Complexity/Complexity course/Comp models/LBA.md",
     "CS/Complexity/Complexity course/Comp models/TM.md",
-    "CS/Complexity/Complexity course/Decidability/Decidability.md",
     "CS/Complexity/Complexity course/Decidability/Undecidable/Methods of showing undecidablity/Computation history.md",
     "CS/Complexity/Complexity course/Decidability/Decidable/A_LBA.md",
     "CS/Complexity/Complexity course/LBA finite configurations.md",
