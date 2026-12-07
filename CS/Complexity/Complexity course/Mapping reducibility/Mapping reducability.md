@@ -10,3 +10,16 @@
 >	>In this case we denote $A \leq_m B$
 
 ^ba19ef
+
+>Lemma:
+>	The relation $\leq_m$ on languages is transitive and reflexive(TODO: Import defs from other projects).
+>Proof:
+>	Show transitivity. easy TODO
+>	Reflexivity is obvious.
+
+^ac0dbf
+
+>Lemma:
+>	$A \leq_m B \iff A^c \leq_m B^c$
+
+^c39c3f

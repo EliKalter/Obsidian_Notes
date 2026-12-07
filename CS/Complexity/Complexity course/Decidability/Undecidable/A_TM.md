@@ -1,5 +1,10 @@
 
 
+>Def ($A_{TM}$):
+>	$A_{TM}:=\{<T,w> \mid \text{ T is a TM that accepts } w\}$
+
+^d88481
+
 >Note:
 >	A_TM is recognizable.
 >Proof:

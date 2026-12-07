@@ -16,6 +16,11 @@
 >	Similar to the last proof, but only one side is needed
 
 >Corollary:
->	Notice that from the def of [[Mapping reducability]], $A \leq_m B$ iff $A^c \leq_m B^c$. Thus, since [[Unrecognizability#^2e5ed4|we know]] $A_{TM}^c$ is not turing recognizable, given $B$, if we want to show that $B$ is unrecognizable, then it suffices to show that: $$A_{TM} \leq_m B^c \implies A_{TM}^c \leq_m B \implies B \text{ is not recognizable}$$
+>	Using [[Mapping reducability#^c39c3f]] , since [[Unrecognizability#^2e5ed4|we know]] $A_{TM}^c$ is not turing recognizable, given $B$, if we want to show that $B$ is unrecognizable, then it suffices to show that: $$A_{TM} \leq_m B^c \implies A_{TM}^c \leq_m B \implies B \text{ is not recognizable}$$
 
 ^fdc73f
+
+>Corollary:
+>	Let $\mathcal{C} \in \{R, RE, coRE\}$ (Deffs are here [[TM#^17e7aa|RE]] [[TM#^e9dda0|coRE]] [[Decidability#^98f83f|R]])
+>	Let $K \in \mathcal{C}$ and $L$ some language. 
+>	Then $L \leq_m K \implies L \in \mathcal{C}$

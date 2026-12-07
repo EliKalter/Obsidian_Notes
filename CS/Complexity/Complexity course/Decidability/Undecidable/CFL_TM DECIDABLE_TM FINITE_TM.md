@@ -3,7 +3,7 @@
 >Therm:
 >	The languages $CFL_{TM}$ (Testing if the language of a TM is a CFL), $DECIDABLE_{TM}$ (Testing if the language of a TM is decidable) and even $FINITE_{TM}$ (Testing if the language of a TM is finite) are all undecidable.
 >Proof:
->	Similar to the proof of [[REG_TM]].
+>	Similar to the proof of [[CS/Complexity/Complexity course/Decidability/Undecidable/REG_TM]].
 >	
 >	>$CFL_{TM}$: $M':=$ Fix a language that is not a $CFL$. Accept it. If $T$ accepts $w$, accept all.
 >	

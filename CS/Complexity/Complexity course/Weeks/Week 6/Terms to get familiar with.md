@@ -21,4 +21,4 @@ RE = Recognizable (Recursively enumerable)
 coRE = Languages for which the completion is in RE
 (The use of "recursive" comes from when the def of this stuff was using lambda clculus)
 
-Minlex order?
+Minlex order? [V]
