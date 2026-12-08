@@ -1,3 +1,1 @@
-
-
-Hard
+Hard [V]

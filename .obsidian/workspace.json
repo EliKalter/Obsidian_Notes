@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "CS/Complexity/Complexity course/RE Hard and complete/RE Complete iff Completion is coRE complete.md",
+                "file": "CS/Complexity/Complexity course/Weeks/Week 7/Exercise.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "RE Complete iff Completion is coRE complete"
+              "title": "Exercise"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "CS/Complexity/Complexity course/RE Hard and complete/RE Complete iff Completion is coRE complete.md",
+                "file": "CS/Complexity/Complexity course/Weeks/Week 7/Exercise.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for RE Complete iff Completion is coRE complete"
+              "title": "Backlinks for Exercise"
             }
           },
           {
@@ -186,8 +186,14 @@
   },
   "active": "f7e58997ba781838",
   "lastOpenFiles": [
-    "CS/Complexity/Complexity course/RE Hard and complete/RE-Hard implies not in coRE (and vise versa).md",
+    "CS/Complexity/Complexity course/LBA finite configurations.md",
+    "CS/Complexity/Complexity course/Weeks/Week 7/Exercise.md",
+    "CS/Complexity/Complexity course/Weeks/Week 6/Exercise.md",
+    "CS/Complexity/Complexity course/Unrecognizibility/EQ_TM/EQ_TM.md",
+    "CS/Complexity/Complexity course/Unrecognizibility/REG_TM/REG_TM.md",
+    "CS/Complexity/Complexity course/Weeks/Week 7/Terms to get familiar with.md",
     "CS/Complexity/Complexity course/RE Hard and complete/RE Complete iff Completion is coRE complete.md",
+    "CS/Complexity/Complexity course/RE Hard and complete/RE-Hard implies not in coRE (and vise versa).md",
     "CS/Complexity/Complexity course/RE Hard and complete",
     "CS/Complexity/Complexity course/Mapping reducibility/Using mapping reducability to show decidability and recognizability.md",
     "CS/Complexity/Complexity course/Mapping reducibility/Mapping reducability.md",
@@ -206,19 +212,13 @@
     "CS/Complexity/Complexity course/Hardness and completeness/Definitions",
     "CS/Complexity/Complexity course/Hardness and completeness",
     "CS/Complexity/Complexity course/Questions.md",
-    "CS/Complexity/Complexity course/Weeks/Week 7/Terms to get familiar with.md",
     "CS/Complexity/Complexity course/Unrecognizibility/REG_TM/C(REG_TM).md",
-    "CS/Complexity/Complexity course/Unrecognizibility/REG_TM/REG_TM.md",
     "CS/Complexity/Complexity course/Decidability/Undecidable/REG_TM.md",
     "CS/Complexity/Complexity course/Unrecognizibility/EQ_TM/C(EQ_TM).md",
     "CS/Complexity/Complexity course/Unrecognizibility/ALL_{TM}/C(ALL_TM).md",
     "CS/Complexity/Complexity course/Unrecognizibility/REG_TM",
-    "CS/Complexity/Complexity course/Unrecognizibility/ALL_{TM}/ALL_TM.md",
     "CS/Complexity/Complexity course/Unrecognizibility/ALL_{TM}",
-    "CS/Complexity/Complexity course/Weeks/Week 7/Exercise.md",
-    "CS/Complexity/Complexity course/Weeks/Week 6/Terms to get familiar with.md",
     "CS/Complexity/Complexity course/Weeks/Week 7",
-    "CS/Complexity/Complexity course/Weeks/Untitled.md",
     "C(EQ_TM)/C(EQ_TM)_output.tex",
     "C(EQ_TM)/header.tex",
     "C(EQ_TM)"
