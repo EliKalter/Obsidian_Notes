@@ -29,3 +29,5 @@ Intuition: TODO
 >	>$\overline{h}(\mathcal{Q}_i(\alpha)):= \overline{h}(\alpha) \setminus v_i$
 >	
 >	And now we say that $x$ occurs free in $\alpha$ when $x \in \overline{h}(\alpha)$.
+
+^bb04ee
