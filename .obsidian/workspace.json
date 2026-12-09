@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Math/Logic/Intro to logic course/First order logic/First order language/Definitions/Expression/Formula/Well formed formula/Free variable.md",
+                "file": "Math/Logic/Intro to logic course/First order logic/Satisfaction/Satisfaction under asignment.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Free variable"
+              "title": "Satisfaction under asignment"
             }
           }
         ]
@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 220.50043487548828
+    "width": 242.50043487548828
   },
   "right": {
     "id": "390efd56954fe1b1",
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Math/Logic/Intro to logic course/First order logic/First order language/Definitions/Expression/Formula/Well formed formula/Free variable.md",
+                "file": "Math/Logic/Intro to logic course/First order logic/Satisfaction/Satisfaction under asignment.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Free variable"
+              "title": "Backlinks for Satisfaction under asignment"
             }
           },
           {
@@ -186,19 +186,23 @@
   },
   "active": "93ef6cbabd324283",
   "lastOpenFiles": [
-    "Math/Logic/Intro to logic course/First order logic/First order language/Definitions/Expression/Formula/Well formed formula/Sentence.md",
-    "Math/Logic/Intro to logic course/First order logic/First order language/Definitions/Expression/Formula/Well formed formula/Free variable.md",
-    "Math/Logic/Intro to logic course/First order logic/First order language/Definitions/Expression/Formula/Well formed formula",
-    "Math/Logic/Intro to logic course/First order logic/First order language/Definitions/Expression/Formula",
-    "Math/Logic/Intro to logic course/First order logic/First order language/Definitions/Expression",
-    "Math/Logic/Intro to logic course/First order logic/First order language/Definitions/Expression/Formula/Well formed formula/Well formed formula.md",
-    "Math/Logic/Intro to logic course/First order logic/First order language/Definitions",
-    "Math/Logic/Intro to logic course/First order logic/First order language/Definitions/Expression/Term.md",
-    "Math/Logic/Intro to logic course/First order logic/First order language/Definitions/Expression/Formula/Atomic formula.md",
-    "Math/Logic/Intro to logic course/First order logic/First order language/Definitions/First order langauge.md",
-    "Math/Logic/Intro to logic course/First order logic/First order language/Definitions/Expression/Expression.md",
-    "Math/Logic/Intro to logic course/First order logic/First order language",
+    "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Well formed formula/Free variable.md",
+    "Math/Logic/Intro to logic course/First order logic/Satisfaction/Satisfaction under asignment.md",
     "Math/Logic/Intro to logic course/First order logic/Structure.md",
+    "Math/Logic/Intro to logic course/First order logic/Assignment.md",
+    "Math/Logic/Intro to logic course/First order logic/Satisfaction",
+    "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Well formed formula/Sentence.md",
+    "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Well formed formula/Notation.md",
+    "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Well formed formula",
+    "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula",
+    "Math/Logic/Intro to logic course/First order logic/First order language/Expression",
+    "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Well formed formula/Well formed formula.md",
+    "Math/Logic/Intro to logic course/First order logic/First order language/Definitions",
+    "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Term.md",
+    "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Atomic formula.md",
+    "Math/Logic/Intro to logic course/First order logic/First order language/First order langauge.md",
+    "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Expression.md",
+    "Math/Logic/Intro to logic course/First order logic/First order language",
     "Math/Logic/Intro to logic course/Weeks/Week 6/Terms to get familiar with.md",
     "Math/Logic/Intro to logic course/First order logic",
     "Math/Logic/Intro to logic course/Weeks/Week 6/Exercise.md",
@@ -214,13 +218,8 @@
     "CS/Complexity/Complexity course/Weeks/Week 7/Terms to get familiar with.md",
     "CS/Complexity/Complexity course/RE Hard and complete/RE Complete iff Completion is coRE complete.md",
     "CS/Complexity/Complexity course/RE Hard and complete/RE-Hard implies not in coRE (and vise versa).md",
-    "CS/Complexity/Complexity course/RE Hard and complete",
     "CS/Complexity/Complexity course/Mapping reducibility/Using mapping reducability to show decidability and recognizability.md",
     "CS/Complexity/Complexity course/Mapping reducibility/Mapping reducability.md",
-    "CS/Complexity/Complexity course/Hardness and completeness/Definitions/Hard.md",
-    "CS/Complexity/Complexity course/Decidability/Decidability.md",
-    "CS/Complexity/Complexity course/Comp models/TM.md",
-    "CS/Complexity/Complexity course/Hardness and completeness/Complete stuff/A_TM is RE-Hard.md",
-    "CS/Complexity/Complexity course/Decidability/Undecidable/Methods of showing undecidablity/Reduction.md"
+    "CS/Complexity/Complexity course/Hardness and completeness/Definitions/Hard.md"
   ]
 }
