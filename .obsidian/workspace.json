@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Math/Logic/Intro to logic course/First order logic/Satisfaction/Satisfaction under asignment.md",
+                "file": "Math/Logic/Intro to logic course/First order logic/Logical implication/Valid formula.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Satisfaction under asignment"
+              "title": "Valid formula"
             }
           }
         ]
@@ -78,7 +78,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 242.50043487548828
+    "width": 337.5004348754883
   },
   "right": {
     "id": "390efd56954fe1b1",
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Math/Logic/Intro to logic course/First order logic/Satisfaction/Satisfaction under asignment.md",
+                "file": "Math/Logic/Intro to logic course/First order logic/Logical implication/Valid formula.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Satisfaction under asignment"
+              "title": "Backlinks for Valid formula"
             }
           },
           {
@@ -186,17 +186,21 @@
   },
   "active": "93ef6cbabd324283",
   "lastOpenFiles": [
-    "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Well formed formula/Free variable.md",
-    "Math/Logic/Intro to logic course/First order logic/Satisfaction/Satisfaction under asignment.md",
+    "Math/Logic/Intro to logic course/First order logic/Logical implication/Implication.md",
+    "Math/Logic/Intro to logic course/First order logic/Logical implication/Valid formula.md",
+    "Math/Logic/Intro to logic course/First order logic/Satisfaction/Satisfaction under assignment.md",
+    "Math/Logic/Intro to logic course/First order logic/Logical implication",
+    "Math/Logic/Intro to logic course/First order logic/Satisfaction/True sentence.md",
+    "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Well formed formula/Sentence.md",
     "Math/Logic/Intro to logic course/First order logic/Structure.md",
+    "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Well formed formula/Well formed formula.md",
+    "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Well formed formula/Free variable.md",
     "Math/Logic/Intro to logic course/First order logic/Assignment.md",
     "Math/Logic/Intro to logic course/First order logic/Satisfaction",
-    "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Well formed formula/Sentence.md",
     "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Well formed formula/Notation.md",
     "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Well formed formula",
     "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula",
     "Math/Logic/Intro to logic course/First order logic/First order language/Expression",
-    "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Well formed formula/Well formed formula.md",
     "Math/Logic/Intro to logic course/First order logic/First order language/Definitions",
     "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Term.md",
     "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Atomic formula.md",
@@ -209,7 +213,6 @@
     "Math/Logic/Intro to logic course/Weeks/Untitled.md",
     "Math/Logic/Intro to logic course/Weeks/Week 7",
     "Math/Logic/Intro to logic course/Weeks/Week 6",
-    "Math/Logic/Intro to logic course/Weeks",
     "CS/Complexity/Complexity course/Weeks/Week 7/Exercise.md",
     "CS/Complexity/Complexity course/LBA finite configurations.md",
     "CS/Complexity/Complexity course/Weeks/Week 6/Exercise.md",
@@ -218,8 +221,6 @@
     "CS/Complexity/Complexity course/Weeks/Week 7/Terms to get familiar with.md",
     "CS/Complexity/Complexity course/RE Hard and complete/RE Complete iff Completion is coRE complete.md",
     "CS/Complexity/Complexity course/RE Hard and complete/RE-Hard implies not in coRE (and vise versa).md",
-    "CS/Complexity/Complexity course/Mapping reducibility/Using mapping reducability to show decidability and recognizability.md",
-    "CS/Complexity/Complexity course/Mapping reducibility/Mapping reducability.md",
-    "CS/Complexity/Complexity course/Hardness and completeness/Definitions/Hard.md"
+    "CS/Complexity/Complexity course/Mapping reducibility/Using mapping reducability to show decidability and recognizability.md"
   ]
 }
