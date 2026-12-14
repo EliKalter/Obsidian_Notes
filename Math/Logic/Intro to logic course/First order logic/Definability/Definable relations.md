@@ -21,5 +21,17 @@
 >	It is inherently difficult to show an example of a set that is not definable, as we can not define it. It is hard to say what it is. Later (TODO) we will give such example (Using the set of Godel numbers)
 
 >Example:
->	$$
+>	$\exists v_3 v_2 = v_1 + S v_3$ defines $\{(v_1,v_2) \mid v_1 < v_2\}$
+
+>Examp:
+>	For any $n \in \mathbb{N}$ $\{n\}$ is definable. With $v_1 = S^n 0$ ($S^n$ denotes $SSSSS$  $n$ times)
+
+>Examp:
+>	The set of primes is definable. See the formula in the book TODO
+
+>Examp:
+>	Exponentiation (i.e. $\{(n,m,p) \mid p = n^m\}$) is also definable Proof later
+
+>Note:
+>	Later we will argue that any decidable (or even effectively enumerable set is definable)
 
