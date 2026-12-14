@@ -20,8 +20,23 @@
               "icon": "lucide-file",
               "title": "Homomorphism theorem"
             }
+          },
+          {
+            "id": "b389a270e7fef5ac",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Math/Logic/Intro to logic course/First order logic/Homomorphism/Homomorphism theorem.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Homomorphism theorem"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -180,35 +195,34 @@
       "daily-notes:Open today's daily note": false,
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
-      "bases:Create new base": false,
-      "export-studio:Export notes…": false
+      "bases:Create new base": false
     }
   },
-  "active": "93ef6cbabd324283",
+  "active": "b389a270e7fef5ac",
   "lastOpenFiles": [
-    "Math/Logic/Intro to logic course/First order logic/Homomorphism/Homomorphism.md",
+    "Math/Logic/Intro to logic course/First order logic/Satisfaction/Satisfaction under assignment.md",
     "Math/Logic/Intro to logic course/First order logic/Homomorphism/Homomorphism theorem.md",
+    "Math/Logic/Intro to logic course/First order logic/Homomorphism/Homomorphism.md",
+    "Math/Logic/Intro to logic course/First order logic/Assignment.md",
+    "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Term.md",
     "Math/Logic/Intro to logic course/First order logic/Homomorphism",
     "Math/Logic/Intro to logic course/First order logic/Definability/Elementary classes.md",
     "Math/Logic/Intro to logic course/First order logic/Definability/Definable relations.md",
     "Math/Logic/Intro to logic course/First order logic/Logical implication/Implication.md",
     "Math/Logic/Intro to logic course/First order logic/Definability",
     "Math/Logic/Intro to logic course/First order logic/Logical implication/Valid formula.md",
-    "Math/Logic/Intro to logic course/First order logic/Satisfaction/Satisfaction under assignment.md",
     "Math/Logic/Intro to logic course/First order logic/Satisfaction/True sentence.md",
     "Math/Logic/Intro to logic course/First order logic/Logical implication",
     "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Well formed formula/Sentence.md",
     "Math/Logic/Intro to logic course/First order logic/Structure.md",
     "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Well formed formula/Well formed formula.md",
     "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Well formed formula/Free variable.md",
-    "Math/Logic/Intro to logic course/First order logic/Assignment.md",
     "Math/Logic/Intro to logic course/First order logic/Satisfaction",
     "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Well formed formula/Notation.md",
     "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Well formed formula",
     "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula",
     "Math/Logic/Intro to logic course/First order logic/First order language/Expression",
     "Math/Logic/Intro to logic course/First order logic/First order language/Definitions",
-    "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Term.md",
     "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Formula/Atomic formula.md",
     "Math/Logic/Intro to logic course/First order logic/First order language/First order langauge.md",
     "Math/Logic/Intro to logic course/First order logic/First order language/Expression/Expression.md",

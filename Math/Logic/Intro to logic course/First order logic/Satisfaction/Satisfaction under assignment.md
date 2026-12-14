@@ -9,9 +9,11 @@
 >	Then we say that $\mathfrak{A}$ satisfies $\varphi$ with $s$ and denote $\vDash_{\mathfrak{A}} \varphi [s]$ when:
 >	>If $\varphi$ is an [[Atomic formula]]:
 >	>	>If $\varphi = "=t_1 t_2"$ for $t_1,t_2$ [[Term]]s, then $\vDash_{\mathfrak{A}} \varphi [s]$ when $\overline{s}(t_1) = \overline{s}(t_2)$
->	>	
+
 >	>	>O.w. $\varphi = "P t_1 \dots t_n"$ for $P$ a predicate and $t_i$'s terms. Then $\vDash_{\mathfrak{A}} \varphi [s]$ when $(\overline{s}(t_1),\dots,\overline{s}(t_n)) \in P^\mathfrak{A}$.
->	>	
+
+^849e3d
+
 >	>	Notice that since the atomic formulas were defined to be of this format with the predicate, we have covered all cases
 >	
 >	>O.w $\varphi$ is a complex formula.
